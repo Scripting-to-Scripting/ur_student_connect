@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Accommodation - UR Student Connect</title>
+  <meta name="description" content="Discover verified student rooms, shared apartments, and housing near University of Rwanda campuses." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand" aria-label="UR Student Connect Home">
+        <img src="assets/images/branding/logo.svg" alt="UR Student Connect Emblem" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">UR Student Connect</span>
+          <span class="brand-badge">University of Rwanda</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-controls="primary-nav-wrapper" aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg class="hamburger-icon" viewBox="0 0 24 24" fill="none">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="nav-wrapper" id="primary-nav-wrapper">
+        <nav class="primary-nav" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="exchange.html">Exchange</a></li>
+            <li><a href="accommodation.html" class="active">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-auth">
+          <a href="login.html" class="login-link">Login</a>
+          <a href="register.html" class="btn btn-primary register-btn">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Campus Housing</span>
+        <h1 class="section-title">Student Accommodation &amp; Housing</h1>
+        <p class="section-subtitle">
+          Find affordable, verified rooms, hostels, and shared flats near your University of Rwanda campus without exploitative broker fees.
+        </p>
+      </div>
+    </section>
+
+    <!-- Accommodation Listings Grid -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button class="filter-pill active" type="button">All Campuses</button>
+            <button class="filter-pill" type="button">Rukara (CE)</button>
+            <button class="filter-pill" type="button">Huye (CASS/CST)</button>
+            <button class="filter-pill" type="button">Gikondo (CBE)</button>
+            <button class="filter-pill" type="button">Remera (CMHS)</button>
+          </div>
+          <a href="login.html" class="btn btn-primary btn-sm">+ Post a Room</a>
+        </div>
+
+        <div class="listings-grid">
+          <!-- Room 1 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-accommodation">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                Accommodation
+              </span>
+              <span class="listing-status-tag">● Available</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Private Single Room</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Near Rukara Campus Gate
+              </p>
+              <div class="listing-price-highlight">35,000 RWF / month</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Type:</span> <strong>Single Bedroom (Tiled)</strong></li>
+                <li class="listing-meta-item"><span>Includes:</span> <strong>Water &amp; Electricity</strong></li>
+                <li class="listing-meta-item"><span>Distance:</span> <strong>5 mins to Lecture Halls</strong></li>
+                <li class="listing-meta-item"><span>Security:</span> <strong>Gated Compound</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">View Details &amp; Contact</a>
+            </div>
+          </article>
+
+          <!-- Room 2 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-accommodation">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                Accommodation
+              </span>
+              <span class="listing-status-tag">● 1 Spot Left</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Shared Student House (2 Rooms)</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Huye Taba Area (Behind Campus)
+              </p>
+              <div class="listing-price-highlight">25,000 RWF / student</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Type:</span> <strong>Shared 2-Bed House</strong></li>
+                <li class="listing-meta-item"><span>Amenities:</span> <strong>Study Desk, Inside Toilet</strong></li>
+                <li class="listing-meta-item"><span>Distance:</span> <strong>8 mins walk to CST</strong></li>
+                <li class="listing-meta-item"><span>Availability:</span> <strong>Immediate Move-in</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">View Details &amp; Contact</a>
+            </div>
+          </article>
+
+          <!-- Room 3 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-accommodation">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                Accommodation
+              </span>
+              <span class="listing-status-tag">● Available</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Modern Annex Room</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Gikondo Mburabuturo
+              </p>
+              <div class="listing-price-highlight">45,000 RWF / month</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Type:</span> <strong>Self-contained Room</strong></li>
+                <li class="listing-meta-item"><span>Includes:</span> <strong>Water tank, Prepaid Cashpower</strong></li>
+                <li class="listing-meta-item"><span>Distance:</span> <strong>10 mins to CBE</strong></li>
+                <li class="listing-meta-item"><span>Environment:</span> <strong>Quiet study area</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">View Details &amp; Contact</a>
+            </div>
+          </article>
+
+          <!-- Room 4 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-accommodation">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                Accommodation
+              </span>
+              <span class="listing-status-tag">● Available</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Studio Room near Busogo</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Busogo Musanze Road
+              </p>
+              <div class="listing-price-highlight">30,000 RWF / month</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Type:</span> <strong>Spacious Room with Porch</strong></li>
+                <li class="listing-meta-item"><span>Distance:</span> <strong>6 mins to CAVM</strong></li>
+                <li class="listing-meta-item"><span>Water:</span> <strong>Constant tap supply</strong></li>
+                <li class="listing-meta-item"><span>Tenant:</span> <strong>Prefer UR Student</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">View Details &amp; Contact</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-brand">
+            <img src="assets/images/branding/logo.svg" alt="UR Student Connect logo" width="36" height="36" />
+            <span class="footer-brand-name">UR Student Connect</span>
+          </a>
+          <p class="footer-brand-desc">
+            A local student-powered platform for exchanging resources, finding accommodation, and supporting students across University of Rwanda campuses.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Platform</h3>
+          <ul class="footer-links-list">
+            <li><a href="exchange.html">Student Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Student Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Student Resources</h3>
+          <ul class="footer-links-list">
+            <li><a href="index.html#recent-listings">Recent Listings</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="register.html">Campus Directory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-links-list">
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+            <li><a href="index.html#about">About Initiative</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-row">
+        <p>&copy; 2026 UR Student Connect. Student community platform prototype for University of Rwanda.</p>
+        <p>Project Initiative by NDABIKUNZE Alli</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

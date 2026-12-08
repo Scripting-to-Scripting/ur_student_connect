@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <!-- Rounded Base Background with subtle gold tint -->
+  <rect width="48" height="48" rx="12" fill="#FEF3C7"/>
+  <rect x="0.5" y="0.5" width="47" height="47" rx="11.5" stroke="#D4A72C" stroke-opacity="0.4"/>
+  
+  <!-- Interconnected Student Nodes / Graduate Cap Motif in Warm Gold & Charcoal -->
+  <path d="M24 10L38 17L24 24L10 17L24 10Z" fill="#D4A72C"/>
+  <path d="M14 20.5V29C14 32.5 18.5 35.5 24 35.5C29.5 35.5 34 32.5 34 29V20.5" stroke="#1F2937" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tassel / Node link -->
+  <path d="M38 18V28.5" stroke="#B88814" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="38" cy="29" r="2" fill="#B88814"/>
+  <!-- Exchange Arc Indicator -->
+  <circle cx="24" cy="24" r="2.5" fill="#FEF3C7"/>
+</svg>

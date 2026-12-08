@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Services - UR Student Connect</title>
+  <meta name="description" content="Discover student skills and peer services: tutoring, laptop repair, typing, printing, and graphic design." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand" aria-label="UR Student Connect Home">
+        <img src="assets/images/branding/logo.svg" alt="UR Student Connect Emblem" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">UR Student Connect</span>
+          <span class="brand-badge">University of Rwanda</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-controls="primary-nav-wrapper" aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg class="hamburger-icon" viewBox="0 0 24 24" fill="none">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="nav-wrapper" id="primary-nav-wrapper">
+        <nav class="primary-nav" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="exchange.html">Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html" class="active">Services</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-auth">
+          <a href="login.html" class="login-link">Login</a>
+          <a href="register.html" class="btn btn-primary register-btn">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Student Skills Directory</span>
+        <h1 class="section-title">Peer Student Services</h1>
+        <p class="section-subtitle">
+          Support fellow students offering technical, academic, and creative services across University of Rwanda campuses.
+        </p>
+      </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button class="filter-pill active" type="button">All Services</button>
+            <button class="filter-pill" type="button">Tech &amp; Laptop Repairs</button>
+            <button class="filter-pill" type="button">Peer Academic Tutoring</button>
+            <button class="filter-pill" type="button">Design &amp; Printing</button>
+          </div>
+          <a href="login.html" class="btn btn-primary btn-sm">+ Offer a Service</a>
+        </div>
+
+        <div class="listings-grid">
+          <!-- Service 1 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-service">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                Service
+              </span>
+              <span class="listing-status-tag">● Available</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Laptop Formatting &amp; OS Installation</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Rukara &amp; Nyarugenge Campuses
+              </p>
+              <div class="listing-price-highlight">3,000 RWF / machine</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Provider:</span> <strong>IT Student (Year 3)</strong></li>
+                <li class="listing-meta-item"><span>Includes:</span> <strong>Windows/Linux, MS Office, Antivirus</strong></li>
+                <li class="listing-meta-item"><span>Turnaround:</span> <strong>Same-day service</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">Book Service</a>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-service">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                Service
+              </span>
+              <span class="listing-status-tag">● Available</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Economics &amp; Statistics Tutoring</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Gikondo Campus (CBE)
+              </p>
+              <div class="listing-price-highlight">2,500 RWF / 2h session</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Tutor:</span> <strong>Finalist Economics Major</strong></li>
+                <li class="listing-meta-item"><span>Topics:</span> <strong>Micro, Macro, SPSS, Stata</strong></li>
+                <li class="listing-meta-item"><span>Format:</span> <strong>Small group or 1-on-1</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">Book Service</a>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-service">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                Service
+              </span>
+              <span class="listing-status-tag">● Available</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Assignment Typing &amp; Document Formatting</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Huye Campus Library
+              </p>
+              <div class="listing-price-highlight">300 RWF / page</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Includes:</span> <strong>APA formatting, Table of Contents</strong></li>
+                <li class="listing-meta-item"><span>Speed:</span> <strong>Fast &amp; Accurate proofreading</strong></li>
+                <li class="listing-meta-item"><span>Delivery:</span> <strong>PDF &amp; Word via WhatsApp/Email</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">Book Service</a>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-service">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                Service
+              </span>
+              <span class="listing-status-tag">● Available</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Student Poster &amp; Presentation Design</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Remera Campus (CMHS)
+              </p>
+              <div class="listing-price-highlight">4,000 RWF / project</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Designer:</span> <strong>Creative Media Student</strong></li>
+                <li class="listing-meta-item"><span>Specialty:</span> <strong>Conference Posters &amp; Slides</strong></li>
+                <li class="listing-meta-item"><span>Tools:</span> <strong>PowerPoint, Canva, Illustrator</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">Book Service</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-brand">
+            <img src="assets/images/branding/logo.svg" alt="UR Student Connect logo" width="36" height="36" />
+            <span class="footer-brand-name">UR Student Connect</span>
+          </a>
+          <p class="footer-brand-desc">
+            A local student-powered platform for exchanging resources, finding accommodation, and supporting students across University of Rwanda campuses.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Platform</h3>
+          <ul class="footer-links-list">
+            <li><a href="exchange.html">Student Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Student Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Student Resources</h3>
+          <ul class="footer-links-list">
+            <li><a href="index.html#recent-listings">Recent Listings</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="register.html">Campus Directory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-links-list">
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+            <li><a href="index.html#about">About Initiative</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-row">
+        <p>&copy; 2026 UR Student Connect. Student community platform prototype for University of Rwanda.</p>
+        <p>Project Initiative by NDABIKUNZE Alli</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>
