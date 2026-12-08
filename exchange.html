@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Exchange - UR Student Connect</title>
+  <meta name="description" content="Exchange textbooks, devices, study materials, and student essentials with University of Rwanda students." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand" aria-label="UR Student Connect Home">
+        <img src="assets/images/branding/logo.svg" alt="UR Student Connect Emblem" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">UR Student Connect</span>
+          <span class="brand-badge">University of Rwanda</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-controls="primary-nav-wrapper" aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg class="hamburger-icon" viewBox="0 0 24 24" fill="none">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="nav-wrapper" id="primary-nav-wrapper">
+        <nav class="primary-nav" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="exchange.html" class="active">Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-auth">
+          <a href="login.html" class="login-link">Login</a>
+          <a href="register.html" class="btn btn-primary register-btn">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Peer-to-Peer Exchange</span>
+        <h1 class="section-title">Student Resource Exchange</h1>
+        <p class="section-subtitle">
+          Have something useful you don't need? Swap it with a student who has what you need. Zero cash required.
+        </p>
+      </div>
+    </section>
+
+    <!-- Exchange Content -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button class="filter-pill active" type="button">All Exchanges</button>
+            <button class="filter-pill" type="button">Study Materials</button>
+            <button class="filter-pill" type="button">Electronics &amp; Tools</button>
+            <button class="filter-pill" type="button">Student Food &amp; Essentials</button>
+          </div>
+          <button class="btn btn-primary btn-sm" type="button" id="propose-exchange-btn">+ Propose an Exchange</button>
+        </div>
+
+        <!-- Exchange Grid — populated dynamically from the database by exchange.js -->
+        <p id="exchange-listings-status"
+           style="display:none; color:var(--text-secondary); font-size:0.9rem; padding:1rem 0;"
+           aria-live="polite"></p>
+
+        <div id="exchange-listings-grid" class="listings-grid" aria-label="Exchange listings">
+          <!-- Listings loaded from php/exchange/list.php -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-brand">
+            <img src="assets/images/branding/logo.svg" alt="UR Student Connect logo" width="36" height="36" />
+            <span class="footer-brand-name">UR Student Connect</span>
+          </a>
+          <p class="footer-brand-desc">
+            A local student-powered platform for exchanging resources, finding accommodation, and supporting students across University of Rwanda campuses.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Platform</h3>
+          <ul class="footer-links-list">
+            <li><a href="exchange.html">Student Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Student Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Student Resources</h3>
+          <ul class="footer-links-list">
+            <li><a href="index.html#recent-listings">Recent Listings</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="register.html">Campus Directory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-links-list">
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+            <li><a href="index.html#about">About Initiative</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-row">
+        <p>&copy; 2026 UR Student Connect. Student community platform prototype for University of Rwanda.</p>
+        <p>Project Initiative by NDABIKUNZE Alli</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/auth.js" defer></script>
+  <script src="js/exchange.js" defer></script>
+
+  <!-- ── Propose an Exchange Modal ──────────────────────────────────────────────── -->
+  <!--
+    This modal is opened by exchange.js when an authenticated student clicks
+    "+ Propose an Exchange". Unauthenticated students are redirected to login.html.
+    The modal uses existing CSS classes so no new styles are needed.
+  -->
+  <div id="exchange-modal"
+       role="dialog"
+       aria-modal="true"
+       aria-labelledby="exchange-modal-title"
+       aria-hidden="true"
+       style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.55);
+              z-index:1000; align-items:center; justify-content:center; padding:1rem;">
+
+    <div class="auth-card" style="max-width:520px; width:100%; max-height:90vh; overflow-y:auto; position:relative;">
+
+      <!-- Close button -->
+      <button id="exchange-modal-close"
+              type="button"
+              aria-label="Close modal"
+              style="position:absolute; top:1rem; right:1rem; background:none; border:none;
+                     cursor:pointer; font-size:1.25rem; color:var(--text-secondary);">✕</button>
+
+      <div class="auth-card-header">
+        <h2 id="exchange-modal-title" class="auth-card-title">Propose an Exchange</h2>
+        <p class="auth-card-subtitle">Tell students what you have and what you need in return.</p>
+      </div>
+
+      <!-- Alert container for success / error messages -->
+      <div id="exchange-modal-alert" class="auth-alert" style="display:none;" role="alert"></div>
+
+      <form id="exchange-create-form" action="#" method="POST" novalidate>
+
+        <div class="form-group">
+          <label for="exc-title" class="form-label">Listing Title <span aria-hidden="true">*</span></label>
+          <input type="text"
+                 id="exc-title"
+                 name="title"
+                 class="form-input"
+                 placeholder="e.g. Maize exchange for Rice"
+                 maxlength="200"
+                 required />
+          <span class="form-helper">A short, clear title for your exchange offer</span>
+        </div>
+
+        <div class="form-group">
+          <label for="exc-description" class="form-label">Description <span aria-hidden="true">*</span></label>
+          <textarea id="exc-description"
+                    name="description"
+                    class="form-input"
+                    rows="4"
+                    placeholder="Describe what you have, its condition, quantity, and any other relevant details."
+                    required
+                    style="resize:vertical;"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="exc-item-needed" class="form-label">What Do You Need in Return? <span aria-hidden="true">*</span></label>
+          <input type="text"
+                 id="exc-item-needed"
+                 name="item_needed"
+                 class="form-input"
+                 placeholder="e.g. 5 kg Rice"
+                 maxlength="200"
+                 required />
+          <span class="form-helper">Describe the item or resource you want in exchange</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top:1rem;">
+          Submit Listing
+        </button>
+
+      </form>
+    </div>
+  </div>
+</body>
+</html>
+

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Marketplace - UR Student Connect</title>
+  <meta name="description" content="Buy, sell, and swap student electronics, textbooks, laptops, and essentials within University of Rwanda." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand" aria-label="UR Student Connect Home">
+        <img src="assets/images/branding/logo.svg" alt="UR Student Connect Emblem" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">UR Student Connect</span>
+          <span class="brand-badge">University of Rwanda</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-controls="primary-nav-wrapper" aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg class="hamburger-icon" viewBox="0 0 24 24" fill="none">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="nav-wrapper" id="primary-nav-wrapper">
+        <nav class="primary-nav" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="exchange.html">Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html" class="active">Marketplace</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-auth">
+          <a href="login.html" class="login-link">Login</a>
+          <a href="register.html" class="btn btn-primary register-btn">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Student Marketplace</span>
+        <h1 class="section-title">Buy, Sell &amp; Swap Student Goods</h1>
+        <p class="section-subtitle">
+          Affordable textbooks, laptops, accessories, room items, and campus gear directly from student peers.
+        </p>
+      </div>
+    </section>
+
+    <!-- Marketplace Grid -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button class="filter-pill active" type="button">All Items</button>
+            <button class="filter-pill" type="button">Laptops &amp; Tech</button>
+            <button class="filter-pill" type="button">Textbooks &amp; Notes</button>
+            <button class="filter-pill" type="button">Room &amp; Hostel Gear</button>
+          </div>
+          <a href="login.html" class="btn btn-primary btn-sm">+ Sell an Item</a>
+        </div>
+
+        <div class="listings-grid">
+          <!-- Item 1 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-marketplace">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                Marketplace
+              </span>
+              <span class="listing-status-tag">● For Sale</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Student Laptop HP EliteBook 840</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Rukara Campus (Hostel A)
+              </p>
+              <div class="listing-price-highlight">140,000 RWF</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Specs:</span> <strong>Core i5, 8GB RAM, 256GB SSD</strong></li>
+                <li class="listing-meta-item"><span>Condition:</span> <strong>Good • 4h Battery</strong></li>
+                <li class="listing-meta-item"><span>Seller:</span> <strong>Year 3 Computer Science</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">Contact Seller</a>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-marketplace">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                Marketplace
+              </span>
+              <span class="listing-status-tag">● For Sale</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">University Mathematics Textbook</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Rukara Library
+              </p>
+              <div class="listing-price-highlight">5,000 RWF</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Condition:</span> <strong>Used • Clean pages</strong></li>
+                <li class="listing-meta-item"><span>Subject:</span> <strong>Advanced Calculus &amp; Algebra</strong></li>
+                <li class="listing-meta-item"><span>Handover:</span> <strong>Library front desk</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">Contact Seller</a>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-marketplace">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                Marketplace
+              </span>
+              <span class="listing-status-tag">● For Sale</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Foldable Wooden Study Desk</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Huye Campus
+              </p>
+              <div class="listing-price-highlight">18,000 RWF</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Condition:</span> <strong>Like New (used 1 term)</strong></li>
+                <li class="listing-meta-item"><span>Dimensions:</span> <strong>80cm x 50cm</strong></li>
+                <li class="listing-meta-item"><span>Feature:</span> <strong>Folds flat for hostel room</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">Contact Seller</a>
+            </div>
+          </article>
+
+          <!-- Item 4 -->
+          <article class="listing-card">
+            <div class="listing-card-header">
+              <span class="listing-badge badge-marketplace">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                Marketplace
+              </span>
+              <span class="listing-status-tag">● For Sale</span>
+            </div>
+            <div class="listing-card-body">
+              <h2 class="listing-title">Electric Kettle &amp; Stainless Mug</h2>
+              <p style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+                📍 Gikondo Campus
+              </p>
+              <div class="listing-price-highlight">7,000 RWF</div>
+              <ul class="listing-metadata-list">
+                <li class="listing-meta-item"><span>Capacity:</span> <strong>1.8 Litres Fast Boil</strong></li>
+                <li class="listing-meta-item"><span>Condition:</span> <strong>Excellent working order</strong></li>
+                <li class="listing-meta-item"><span>Handover:</span> <strong>CBE Cafeteria</strong></li>
+              </ul>
+            </div>
+            <div class="listing-card-footer">
+              <a href="login.html" class="btn btn-primary btn-block">Contact Seller</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-brand">
+            <img src="assets/images/branding/logo.svg" alt="UR Student Connect logo" width="36" height="36" />
+            <span class="footer-brand-name">UR Student Connect</span>
+          </a>
+          <p class="footer-brand-desc">
+            A local student-powered platform for exchanging resources, finding accommodation, and supporting students across University of Rwanda campuses.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Platform</h3>
+          <ul class="footer-links-list">
+            <li><a href="exchange.html">Student Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Student Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Student Resources</h3>
+          <ul class="footer-links-list">
+            <li><a href="index.html#recent-listings">Recent Listings</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="register.html">Campus Directory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-links-list">
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+            <li><a href="index.html#about">About Initiative</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-row">
+        <p>&copy; 2026 UR Student Connect. Student community platform prototype for University of Rwanda.</p>
+        <p>Project Initiative by NDABIKUNZE Alli</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

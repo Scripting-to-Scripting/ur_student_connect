@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UR Student Connect - Share, Exchange, Find, Save</title>
+  <meta name="description" content="A student-powered platform where University of Rwanda students exchange resources, find accommodation, discover marketplace listings, and access useful student services." />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Google Fonts Inter for clean modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Site Header / Navigation Bar -->
+  <header class="site-header" id="home">
+    <div class="container header-container">
+      <!-- Brand Logo & Name -->
+      <a href="index.html" class="brand" aria-label="UR Student Connect Home">
+        <img src="assets/images/branding/logo.svg" alt="UR Student Connect Emblem" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">UR Student Connect</span>
+          <span class="brand-badge">University of Rwanda</span>
+        </div>
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="nav-toggle" aria-controls="primary-nav-wrapper" aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg class="hamburger-icon" viewBox="0 0 24 24" fill="none">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Nav Items & Auth Controls (Desktop horizontal row) -->
+      <div class="nav-wrapper" id="primary-nav-wrapper">
+        <nav class="primary-nav" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="exchange.html">Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-auth">
+          <a href="login.html" class="login-link">Login</a>
+          <a href="register.html" class="btn btn-primary register-btn">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Landmark -->
+  <main id="main-content">
+
+    <!-- Hero Section (Two-Column Desktop Layout) -->
+    <section class="hero-section" aria-label="Introduction">
+      <div class="container hero-grid">
+        <!-- Left Column: Copy & Actions -->
+        <div class="hero-text">
+          <div class="hero-eyebrow">
+            <span>SHARE • EXCHANGE • FIND • SAVE</span>
+          </div>
+          <h1 class="hero-headline">
+            A student-powered platform for finding what you need and sharing what you have.
+          </h1>
+          <p class="hero-description">
+            Connect with other University of Rwanda students to exchange resources, discover accommodation, find useful services, and explore student listings within your community.
+          </p>
+          <div class="hero-actions">
+            <a href="#recent-listings" class="btn btn-primary">Explore Listings</a>
+            <a href="#post-listing" class="btn btn-secondary">Post What I Have</a>
+          </div>
+          <div class="hero-badges-row">
+            <div class="hero-badge-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#D4A72C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Verified UR Students</span>
+            </div>
+            <div class="hero-badge-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#D4A72C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>Zero Middleman Fees</span>
+            </div>
+            <div class="hero-badge-item">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#D4A72C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              <span>On-Campus Handover</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Student Marketplace Composed Vector Illustration -->
+        <div class="hero-visual">
+          <img src="assets/images/branding/hero.svg" alt="UR Student Connect marketplace visual showing student resource cards, exchange arrows, accommodation, laptop and textbooks" width="560" height="400" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Search Section (Integrated Marketplace Search) -->
+    <section class="search-section" aria-label="Search resources">
+      <div class="container">
+        <div class="search-card">
+          <form id="search-form" role="search" aria-label="Search platform items">
+            <div class="search-form-row">
+              <label for="category-filter" class="visually-hidden">Filter category</label>
+              <select id="category-filter" class="search-category-select">
+                <option value="all">All Categories</option>
+                <option value="exchange">Exchange</option>
+                <option value="accommodation">Accommodation</option>
+                <option value="marketplace">Marketplace</option>
+                <option value="services">Services</option>
+              </select>
+
+              <div class="search-input-group">
+                <svg class="search-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <label for="search-input" class="visually-hidden">Search term</label>
+                <input type="text" id="search-input" class="search-text-input" placeholder="Search textbooks, rooms, calculators, laptops, services..." />
+              </div>
+
+              <button type="submit" class="btn btn-primary search-submit-btn">
+                Search
+              </button>
+            </div>
+          </form>
+
+          <div class="search-quick-tags">
+            <span class="tag-label">Popular searches:</span>
+            <button type="button" class="quick-tag" data-term="Textbook">Textbooks</button>
+            <button type="button" class="quick-tag" data-term="Single Room">Single Room Rukara</button>
+            <button type="button" class="quick-tag" data-term="Laptop">Laptop</button>
+            <button type="button" class="quick-tag" data-term="Maize">Maize Exchange</button>
+            <button type="button" class="quick-tag" data-term="Rukara">Rukara Campus</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Section: "What Can You Do?" -->
+    <section class="section" id="features" aria-label="Platform Features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Everything In One Place</span>
+          <h2 class="section-title">WHAT CAN YOU DO?</h2>
+          <p class="section-subtitle">Discover resources, exchange items, find verified housing, and connect with fellow University of Rwanda students.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1: Student Exchange -->
+          <a href="exchange.html" class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m17 2 4 4-4 4"></path>
+                <path d="M3 11v-1a4 4 0 0 1 4-4h14"></path>
+                <path d="m7 22-4-4 4-4"></path>
+                <path d="M21 13v1a4 4 0 0 1-4 4H3"></path>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Student Exchange</h3>
+            <p class="feature-card-desc">Exchange study materials, calculators, course textbooks, produce, or items you have for what you need.</p>
+            <span class="feature-card-link">Explore Exchanges →</span>
+          </a>
+
+          <!-- Card 2: Accommodation -->
+          <a href="accommodation.html" class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path>
+                <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Accommodation</h3>
+            <p class="feature-card-desc">Find student-friendly single rooms, shared apartments, and verified houses near your UR campus.</p>
+            <span class="feature-card-link">Find Housing →</span>
+          </a>
+
+          <!-- Card 3: Marketplace -->
+          <a href="marketplace.html" class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+                <path d="M3 6h18"></path>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Marketplace</h3>
+            <p class="feature-card-desc">Buy and sell electronics, laptops, textbooks, furniture, and student essentials at affordable student rates.</p>
+            <span class="feature-card-link">Browse Marketplace →</span>
+          </a>
+
+          <!-- Card 4: Services -->
+          <a href="services.html" class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-card-title">Student Services</h3>
+            <p class="feature-card-desc">Discover peer academic tutoring, laptop repairs, typing, printing, graphics, and student skills.</p>
+            <span class="feature-card-link">Discover Services →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Post a Listing CTA Banner -->
+    <section class="post-banner-section" id="post-listing" aria-label="Post listing call to action">
+      <div class="container">
+        <div class="post-banner-card">
+          <div class="post-banner-content">
+            <h2 class="post-banner-title">Have Something to Share or Exchange?</h2>
+            <p class="post-banner-subtitle">
+              Post what you have and let other students discover it. Help your campus peers while finding what you need in return.
+            </p>
+            <a href="exchange.html" class="btn btn-primary">+ Post a Listing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Student Listings Section -->
+    <section class="section" id="recent-listings" aria-label="Popular Listings">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Campus Opportunities</span>
+          <h2 class="section-title">Popular Student Listings</h2>
+          <p class="section-subtitle">Explore recently added items, accommodation openings, and exchange proposals from UR students.</p>
+        </div>
+
+        <!-- Dynamic Listings Grid (4 symmetrical cards rendered by script.js) -->
+        <div id="listings-container" class="listings-grid" role="list">
+          <!-- Populated dynamically by js/script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- How UR Student Connect Works -->
+    <section class="section" id="how-it-works" aria-label="How it works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Simple &amp; Safe</span>
+          <h2 class="section-title">How UR Student Connect Works</h2>
+          <p class="section-subtitle">Three easy steps to find, connect, and exchange resources within your campus community.</p>
+        </div>
+
+        <div class="how-it-works-grid">
+          <article class="step-card">
+            <div class="step-badge">01</div>
+            <h3 class="step-title">Find</h3>
+            <p class="step-desc">
+              Browse listings across your campus for accommodation, course textbooks, electronics, or resource swaps. Filter by campus or category in seconds.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-badge">02</div>
+            <h3 class="step-title">Connect</h3>
+            <p class="step-desc">
+              Get in touch directly with the student posting the listing. Discuss exchange terms, room inspection times, or item condition safely.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-badge">03</div>
+            <h3 class="step-title">Exchange</h3>
+            <p class="step-desc">
+              Meet securely on campus—at the library, cafeteria, or student union—to complete the handover, swap, or accommodation agreement.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Built for Students, By Students (Trust & Community Section) -->
+    <section class="section trust-section" id="about" aria-label="Trust and community">
+      <div class="container">
+        <div class="trust-content-box">
+          <div class="trust-left">
+            <span class="section-eyebrow">Local Student Community</span>
+            <h2>Built for Students, By Students</h2>
+            <p>
+              UR Student Connect is a local digital community initiative designed to support University of Rwanda students. By enabling resource-sharing, student accommodation discovery, and skill exchange, students save money and help each other succeed academically.
+            </p>
+            <ul class="trust-features-list">
+              <li class="trust-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Student-Focused</span>
+              </li>
+              <li class="trust-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Community-Driven</span>
+              </li>
+              <li class="trust-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Peer Resource Sharing</span>
+              </li>
+              <li class="trust-feature-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Local Campus Meetups</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="campus-badges-grid">
+            <h3 class="campus-badges-title">Connected University of Rwanda Campuses</h3>
+            <div class="campuses-pills">
+              <span class="campus-pill">Huye Campus (CASS, CST)</span>
+              <span class="campus-pill">Gikondo Campus (CBE)</span>
+              <span class="campus-pill">Remera Campus (CMHS)</span>
+              <span class="campus-pill">Rukara Campus (CE)</span>
+              <span class="campus-pill">Nyarugenge Campus (CST)</span>
+              <span class="campus-pill">Busogo Campus (CAVM)</span>
+              <span class="campus-pill">Rwamagana Campus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Call to Action -->
+    <section class="final-cta-section" aria-label="Join community">
+      <div class="container">
+        <div class="final-cta-box">
+          <h2 class="final-cta-title">Ready to connect with your student community?</h2>
+          <p class="final-cta-desc">
+            Join other University of Rwanda students. Discover what you need or share what you have today.
+          </p>
+          <div class="final-cta-actions">
+            <a href="#recent-listings" class="btn btn-primary">Explore Listings</a>
+            <a href="register.html" class="btn btn-secondary">Create an Account</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer (4 Columns, Organized & Professional) -->
+  <footer class="site-footer" aria-label="Site Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand Info -->
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-brand">
+            <img src="assets/images/branding/logo.svg" alt="UR Student Connect logo" width="36" height="36" />
+            <span class="footer-brand-name">UR Student Connect</span>
+          </a>
+          <p class="footer-brand-desc">
+            A local student-powered platform for exchanging resources, finding accommodation, and supporting students across University of Rwanda campuses.
+          </p>
+        </div>
+
+        <!-- Col 2: Platform -->
+        <div>
+          <h3 class="footer-col-title">Platform</h3>
+          <ul class="footer-links-list">
+            <li><a href="exchange.html">Student Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Student Services</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Student Resources -->
+        <div>
+          <h3 class="footer-col-title">Student Resources</h3>
+          <ul class="footer-links-list">
+            <li><a href="#recent-listings">Recent Listings</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#post-listing">Post What You Have</a></li>
+            <li><a href="register.html">Campus Directory</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Support & Account -->
+        <div>
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-links-list">
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+            <li><a href="#about">About Initiative</a></li>
+            <li><a href="#home">Campus Safety Tips</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <p>&copy; 2026 UR Student Connect. Student community platform prototype for University of Rwanda.</p>
+        <p>Project Initiative by NDABIKUNZE Alli</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Login - UR Student Connect</title>
+  <meta name="description" content="Log in to UR Student Connect with your University of Rwanda student account." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="brand" aria-label="UR Student Connect Home">
+        <img src="assets/images/branding/logo.svg" alt="UR Student Connect Emblem" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">UR Student Connect</span>
+          <span class="brand-badge">University of Rwanda</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-controls="primary-nav-wrapper" aria-expanded="false" aria-label="Toggle navigation menu">
+        <svg class="hamburger-icon" viewBox="0 0 24 24" fill="none">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="nav-wrapper" id="primary-nav-wrapper">
+        <nav class="primary-nav" aria-label="Main Navigation">
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="exchange.html">Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Services</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-auth">
+          <a href="login.html" class="login-link" style="color: var(--text-primary); font-weight: 700;">Login</a>
+          <a href="register.html" class="btn btn-primary register-btn">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Login Layout -->
+  <main class="auth-page">
+    <div class="auth-card">
+      <div class="auth-card-header">
+        <div style="width: 52px; height: 52px; background: #FEF3C7; border-radius: 14px; display: inline-flex; align-items: center; justify-content: center; margin-bottom: 1rem;">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#92400E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+        <h1 class="auth-card-title">Student Login</h1>
+        <p class="auth-card-subtitle">Access your UR Student Connect account and community listings</p>
+      </div>
+
+      <!-- Authentication Alert Container -->
+      <div id="auth-alert" class="auth-alert" style="display: none;" role="alert"></div>
+
+      <form action="#" method="POST" id="login-form">
+        <div class="form-group">
+          <label for="student-email" class="form-label">Student Email or Registration Number</label>
+          <input type="email" id="student-email" name="email" class="form-input" placeholder="e.g. 221000123@ur.ac.rw" required />
+          <span class="form-helper">Use your University of Rwanda institutional email</span>
+        </div>
+
+        <div class="form-group">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.375rem;">
+            <label for="student-password" class="form-label" style="margin-bottom: 0;">Password</label>
+            <a href="#" style="font-size: 0.75rem; color: #92400E; font-weight: 600;">Forgot Password?</a>
+          </div>
+          <input type="password" id="student-password" name="password" class="form-input" placeholder="Enter your account password" required />
+        </div>
+
+        <div class="form-group" style="display: flex; align-items: center; gap: 0.5rem; margin-top: 0.5rem;">
+          <input type="checkbox" id="remember-me" style="accent-color: var(--primary); cursor: pointer;" />
+          <label for="remember-me" style="font-size: 0.8125rem; color: var(--text-secondary); cursor: pointer;">Remember me on this browser</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" style="margin-top: 1rem;">
+          Log In
+        </button>
+      </form>
+
+      <div class="auth-bottom-links">
+        Don't have an account yet? <a href="register.html">Create a student account</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-brand">
+            <img src="assets/images/branding/logo.svg" alt="UR Student Connect logo" width="36" height="36" />
+            <span class="footer-brand-name">UR Student Connect</span>
+          </a>
+          <p class="footer-brand-desc">
+            A local student-powered platform for exchanging resources, finding accommodation, and supporting students across University of Rwanda campuses.
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Platform</h3>
+          <ul class="footer-links-list">
+            <li><a href="exchange.html">Student Exchange</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="marketplace.html">Marketplace</a></li>
+            <li><a href="services.html">Student Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Student Resources</h3>
+          <ul class="footer-links-list">
+            <li><a href="index.html#recent-listings">Recent Listings</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="register.html">Campus Directory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-col-title">Support</h3>
+          <ul class="footer-links-list">
+            <li><a href="login.html">Student Login</a></li>
+            <li><a href="register.html">Create Account</a></li>
+            <li><a href="index.html#about">About Initiative</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom-row">
+        <p>&copy; 2026 UR Student Connect. Student community platform prototype for University of Rwanda.</p>
+        <p>Project Initiative by NDABIKUNZE Alli</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</body>
+</html>

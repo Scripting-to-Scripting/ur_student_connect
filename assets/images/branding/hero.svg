@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="100%" height="100%" fill="none">
+  <defs>
+    <!-- Soft warm glow -->
+    <radialGradient id="heroGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F8F9FA" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Card Shadow Filter -->
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#111827" flood-opacity="0.08"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#111827" flood-opacity="0.04"/>
+    </filter>
+
+    <!-- Gold Gradients -->
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5B83B"/>
+      <stop offset="100%" stop-color="#C8971E"/>
+    </linearGradient>
+
+    <linearGradient id="softGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Light Background Circle -->
+  <circle cx="280" cy="200" r="180" fill="url(#heroGlow)"/>
+
+  <!-- Background Decorative Dots Grid -->
+  <g opacity="0.3" fill="#D4A72C">
+    <circle cx="50" cy="60" r="2.5"/>
+    <circle cx="70" cy="60" r="2.5"/>
+    <circle cx="90" cy="60" r="2.5"/>
+    <circle cx="50" cy="80" r="2.5"/>
+    <circle cx="70" cy="80" r="2.5"/>
+    <circle cx="90" cy="80" r="2.5"/>
+    <circle cx="490" cy="320" r="2.5"/>
+    <circle cx="510" cy="320" r="2.5"/>
+    <circle cx="530" cy="320" r="2.5"/>
+    <circle cx="490" cy="340" r="2.5"/>
+    <circle cx="510" cy="340" r="2.5"/>
+    <circle cx="530" cy="340" r="2.5"/>
+  </g>
+
+  <!-- Connection / Exchange Curves between Student Cards -->
+  <path d="M160 110 C 240 60, 320 80, 400 90" stroke="#E5E7EB" stroke-width="2" stroke-dasharray="6 6"/>
+  <path d="M120 280 C 180 340, 360 350, 420 300" stroke="#E5E7EB" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- Top-Left Floating Card: Student Accommodation -->
+  <g filter="url(#cardShadow)">
+    <rect x="40" y="55" width="200" height="95" rx="14" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+    <rect x="54" y="70" width="38" height="38" rx="10" fill="#FEF3C7"/>
+    <!-- House Icon -->
+    <path d="M66 94 V84.5 L73 78.5 L80 84.5 V94 H75.5 V88 H70.5 V94 Z" fill="#D4A72C"/>
+    
+    <text x="100" y="83" font-family="'Inter', system-ui, sans-serif" font-size="11" font-weight="700" fill="#92400E" letter-spacing="0.5">ACCOMMODATION</text>
+    <text x="100" y="99" font-family="'Inter', system-ui, sans-serif" font-size="13" font-weight="600" fill="#111827">Single Room Available</text>
+    <text x="100" y="115" font-family="'Inter', system-ui, sans-serif" font-size="11" font-weight="500" fill="#6B7280">Rukara Campus • 35k RWF</text>
+  </g>
+
+  <!-- Top-Right Floating Card: Student Exchange -->
+  <g filter="url(#cardShadow)">
+    <rect x="330" y="45" width="195" height="95" rx="14" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+    <rect x="344" y="60" width="38" height="38" rx="10" fill="#FEF3C7"/>
+    <!-- Exchange Arrows Icon -->
+    <path d="M358 76 L364 71 L370 76 M364 71 V83 M368 82 L362 87 L356 82 M362 87 V75" stroke="#D4A72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <text x="390" y="73" font-family="'Inter', system-ui, sans-serif" font-size="11" font-weight="700" fill="#92400E" letter-spacing="0.5">STUDENT EXCHANGE</text>
+    <text x="390" y="89" font-family="'Inter', system-ui, sans-serif" font-size="13" font-weight="600" fill="#111827">Study Materials Swap</text>
+    <text x="390" y="105" font-family="'Inter', system-ui, sans-serif" font-size="11" font-weight="500" fill="#6B7280">Calculators • Course Notes</text>
+  </g>
+
+  <!-- Central Main Showcase Card: Campus Marketplace -->
+  <g filter="url(#cardShadow)">
+    <rect x="110" y="130" width="340" height="215" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+    
+    <!-- Header of Card -->
+    <rect x="110" y="130" width="340" height="50" rx="18" fill="#FAFAFA"/>
+    <rect x="110" y="165" width="340" height="15" fill="#FAFAFA"/>
+    <line x1="110" y1="180" x2="450" y2="180" stroke="#F3F4F6" stroke-width="1.5"/>
+    
+    <!-- User Badge -->
+    <circle cx="138" cy="155" r="14" fill="#FEF3C7"/>
+    <path d="M138 152 A 4 4 0 1 0 138 144 A 4 4 0 1 0 138 152 Z M130 163 C 130 159, 134 157, 138 157 C 142 157, 146 159, 146 163" fill="#D4A72C"/>
+    <text x="160" y="153" font-family="'Inter', system-ui, sans-serif" font-size="12" font-weight="600" fill="#111827">Alli N. (UR Student)</text>
+    <text x="160" y="167" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="500" fill="#9CA3AF">Active 5m ago • Verified</text>
+    
+    <!-- Verified Shield Badge -->
+    <rect x="360" y="143" width="72" height="24" rx="12" fill="#ECFDF5"/>
+    <text x="396" y="159" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="600" fill="#047857" text-anchor="middle">✓ Verified</text>
+
+    <!-- Item Preview inside Card -->
+    <!-- Laptop graphic -->
+    <g transform="translate(135, 198)">
+      <rect x="0" y="0" width="80" height="54" rx="5" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1.5"/>
+      <rect x="8" y="7" width="64" height="38" rx="3" fill="#111827"/>
+      <!-- Screen icon -->
+      <path d="M36 22 L44 26 L36 30 Z" fill="#D4A72C"/>
+      <path d="M-6 54 L86 54" stroke="#9CA3AF" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="30" y="52" width="20" height="2" rx="1" fill="#D1D5DB"/>
+    </g>
+
+    <!-- Details Column -->
+    <text x="232" y="210" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="700" fill="#D4A72C" letter-spacing="0.5">MARKETPLACE LISTING</text>
+    <text x="232" y="228" font-family="'Inter', system-ui, sans-serif" font-size="14" font-weight="700" fill="#111827">HP EliteBook 840 G5</text>
+    <text x="232" y="246" font-family="'Inter', system-ui, sans-serif" font-size="12" font-weight="600" fill="#047857">180,000 RWF <tspan fill="#6B7280" font-weight="400" font-size="11">or Exchange for iPad</tspan></text>
+    <text x="232" y="262" font-family="'Inter', system-ui, sans-serif" font-size="11" font-weight="400" fill="#6B7280">Location: Huye Campus</text>
+
+    <!-- Connect & Message Button -->
+    <g transform="translate(135, 278)">
+      <rect x="0" y="0" width="290" height="42" rx="10" fill="url(#goldGradient)"/>
+      <text x="145" y="26" font-family="'Inter', system-ui, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">Connect with Student →</text>
+    </g>
+  </g>
+
+  <!-- Bottom-Left Badge: Student Services -->
+  <g filter="url(#cardShadow)">
+    <rect x="45" y="275" width="160" height="65" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+    <circle cx="75" cy="307" r="18" fill="#FEF3C7"/>
+    <!-- Service Tools Icon -->
+    <path d="M70 307 L75 302 L80 307 M75 302 V312" stroke="#D4A72C" stroke-width="2" stroke-linecap="round"/>
+    <text x="102" y="302" font-family="'Inter', system-ui, sans-serif" font-size="11" font-weight="700" fill="#111827">Student Services</text>
+    <text x="102" y="318" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="500" fill="#6B7280">Peer Tutoring &amp; Tech</text>
+  </g>
+
+  <!-- Bottom-Right Floating Pill: Fast Local Handover -->
+  <g filter="url(#cardShadow)">
+    <rect x="365" y="295" width="165" height="50" rx="25" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+    <circle cx="390" cy="320" r="14" fill="#FEF3C7"/>
+    <path d="M386 320 L389 323 L395 317" stroke="#D4A72C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="412" y="318" font-family="'Inter', system-ui, sans-serif" font-size="11" font-weight="700" fill="#111827">Campus Handover</text>
+    <text x="412" y="331" font-family="'Inter', system-ui, sans-serif" font-size="10" font-weight="500" fill="#6B7280">Safe &amp; On-Campus</text>
+  </g>
+</svg>
